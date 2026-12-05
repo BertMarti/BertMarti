@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="200" viewBox="0 0 480 200" role="img" aria-labelledby="cl-title cl-desc">
 <title id="cl-title">commitling de @BertMarti</title>
-<desc id="cl-desc">Arbusto, durmiendo. 1.753 XP, racha de 0 días, 6 días activos en los últimos 30. Accesorios: flor.</desc>
+<desc id="cl-desc">Arbusto, durmiendo. 1.753 XP, racha de 0 días, 5 días activos en los últimos 30. Accesorios: flor.</desc>
 <style>
 .t{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono","Liberation Mono",monospace}
 .b{font-weight:700}
@@ -36,7 +36,7 @@
 <text class="t" x="222" y="150" font-size="10" fill="#6f675e">racha</text>
 <text class="t b" x="222" y="168" font-size="15" fill="#2b2724">0 días</text>
 <text class="t" x="308" y="150" font-size="10" fill="#6f675e">activo 30 d</text>
-<text class="t b" x="308" y="168" font-size="15" fill="#2b2724">6/30</text>
+<text class="t b" x="308" y="168" font-size="15" fill="#2b2724">5/30</text>
 <text class="t" x="402" y="150" font-size="10" fill="#6f675e">repos</text>
 <text class="t b" x="402" y="168" font-size="15" fill="#2b2724">12</text>
 <text class="t" x="222" y="188" font-size="10" fill="#6f675e">accesorios: flor</text>

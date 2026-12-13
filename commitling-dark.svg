@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="200" viewBox="0 0 480 200" role="img" aria-labelledby="cl-title cl-desc">
 <title id="cl-title">commitling de @BertMarti</title>
-<desc id="cl-desc">Retoño, durmiendo. 760 XP, racha de 0 días, 2 días activos en los últimos 30. Accesorios: flor.</desc>
+<desc id="cl-desc">Brote, durmiendo. 364 XP, racha de 0 días, 1 días activos en los últimos 30. Accesorios: flor.</desc>
 <style>
 .t{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono","Liberation Mono",monospace}
 .b{font-weight:700}
@@ -15,28 +15,28 @@
 <path d="M28 177h144" stroke="#4a433d" stroke-width="2" stroke-dasharray="8 4" shape-rendering="crispEdges"/>
 <path d="M202.5 28v144" stroke="#4a433d" stroke-dasharray="2 4" shape-rendering="crispEdges"/>
 <g class="bob" shape-rendering="crispEdges">
-<path fill="#f3efe6" d="M90 16h20v10h-20zM80 26h10v10h-10zM110 26h10v10h-10zM40 36h20v10h-20zM80 36h10v10h-10zM110 36h10v10h-10zM30 46h10v10h-10zM60 46h10v10h-10zM80 46h10v10h-10zM110 46h10v10h-10zM130 46h10v10h-10zM160 46h10v10h-10zM30 56h10v10h-10zM70 56h20v10h-20zM110 56h20v10h-20zM160 56h10v10h-10zM40 66h20v10h-20zM140 66h20v10h-20zM60 76h30v10h-30zM110 76h30v10h-30zM40 86h30v10h-30zM130 86h30v10h-30zM30 96h10v10h-10zM160 96h10v10h-10zM20 106h10v10h-10zM170 106h10v10h-10zM20 116h10v10h-10zM170 116h10v10h-10zM20 126h10v10h-10zM170 126h10v10h-10zM20 136h10v10h-10zM170 136h10v10h-10zM30 146h10v10h-10zM160 146h10v10h-10zM40 156h120v10h-120zM50 166h10v10h-10zM80 166h10v10h-10zM110 166h10v10h-10zM140 166h10v10h-10z"/>
-<path fill="#7fb069" d="M90 26h20v10h-20zM90 36h20v10h-20zM40 46h20v10h-20zM90 46h20v10h-20zM140 46h10v10h-10zM40 56h30v10h-30zM90 56h20v10h-20zM130 56h30v10h-30zM60 66h80v10h-80zM90 76h20v10h-20zM70 86h60v10h-60zM40 96h120v10h-120zM30 106h10v10h-10zM50 106h120v10h-120zM30 116h140v10h-140zM30 126h60v10h-60zM110 126h60v10h-60zM30 136h140v10h-140zM40 146h120v10h-120z"/>
-<path fill="#e6aa68" d="M150 36h10v10h-10zM60 166h20v10h-20zM120 166h20v10h-20z"/>
-<path fill="#f3efe6" d="M40 106h10v10h-10z"/>
-<path fill="#ca3c25" d="M150 26h10v10h-10zM140 36h10v10h-10zM160 36h10v10h-10zM150 46h10v10h-10z"/>
-<path fill="#2b2724" d="M90 126h20v10h-20z"/>
-<g class="eyes"><path fill="#2b2724" d="M60 106h30v10h-30zM110 106h30v10h-30z"/></g>
+<path fill="#f3efe6" d="M40 46h30v10h-30zM130 46h30v10h-30zM30 56h10v10h-10zM70 56h20v10h-20zM110 56h20v10h-20zM160 56h10v10h-10zM30 66h10v10h-10zM90 66h20v10h-20zM160 66h10v10h-10zM40 76h30v10h-30zM130 76h30v10h-30zM70 86h20v10h-20zM110 86h20v10h-20zM60 96h30v10h-30zM110 96h30v10h-30zM40 106h20v10h-20zM140 106h20v10h-20zM30 116h10v10h-10zM160 116h10v10h-10zM30 126h10v10h-10zM160 126h10v10h-10zM30 136h10v10h-10zM160 136h10v10h-10zM30 146h10v10h-10zM160 146h10v10h-10zM40 156h10v10h-10zM150 156h10v10h-10zM50 166h100v10h-100z"/>
+<path fill="#7fb069" d="M40 56h30v10h-30zM130 56h30v10h-30zM40 66h50v10h-50zM110 66h50v10h-50zM70 76h60v10h-60zM90 86h20v10h-20zM90 96h20v10h-20zM70 106h70v10h-70zM40 116h120v10h-120zM40 126h120v10h-120zM40 136h120v10h-120zM40 146h50v10h-50zM110 146h50v10h-50zM50 156h100v10h-100z"/>
+<path fill="#e6aa68" d="M150 26h10v10h-10z"/>
+<path fill="#f3efe6" d="M60 106h10v10h-10z"/>
+<path fill="#ca3c25" d="M150 16h10v10h-10zM140 26h10v10h-10zM160 26h10v10h-10zM150 36h10v10h-10z"/>
+<path fill="#2b2724" d="M90 146h20v10h-20z"/>
+<g class="eyes"><path fill="#2b2724" d="M60 126h30v10h-30zM110 126h30v10h-30z"/></g>
 </g>
 <g shape-rendering="crispEdges"><path class="z z1" fill="#f3efe6" d="M166 52h2v2h-2zM168 52h2v2h-2zM170 52h2v2h-2zM172 52h2v2h-2zM170 54h2v2h-2zM168 56h2v2h-2zM166 58h2v2h-2zM168 58h2v2h-2zM170 58h2v2h-2zM172 58h2v2h-2z"/><path class="z z2" fill="#f3efe6" d="M178 38h2v2h-2zM180 38h2v2h-2zM182 38h2v2h-2zM184 38h2v2h-2zM182 40h2v2h-2zM180 42h2v2h-2zM178 44h2v2h-2zM180 44h2v2h-2zM182 44h2v2h-2zM184 44h2v2h-2z"/><path class="z z3" fill="#f3efe6" d="M190 22h3v3h-3zM193 22h3v3h-3zM196 22h3v3h-3zM199 22h3v3h-3zM196 25h3v3h-3zM193 28h3v3h-3zM190 31h3v3h-3zM193 31h3v3h-3zM196 31h3v3h-3zM199 31h3v3h-3z"/></g>
 <text class="t" x="222" y="36" font-size="11" fill="#a39a8e">@BertMarti</text>
 <text class="t" x="460" y="36" font-size="11" fill="#a39a8e" text-anchor="end">commitling</text>
-<text class="t b" x="222" y="64" font-size="22" fill="#f3efe6">Retoño</text>
+<text class="t b" x="222" y="64" font-size="22" fill="#f3efe6">Brote</text>
 <rect x="222" y="78" width="8" height="8" fill="#a39a8e" shape-rendering="crispEdges"/>
 <text class="t" x="236" y="86" font-size="12" fill="#f3efe6">Durmiendo</text>
-<text class="t" x="460" y="86" font-size="11" fill="#a39a8e" text-anchor="end">fase 3 de 5</text>
-<text class="t" x="222" y="110" font-size="12" fill="#f3efe6">760 XP</text>
-<text class="t" x="460" y="110" font-size="11" fill="#a39a8e" text-anchor="end">arbusto: 1.000 XP</text>
-<g shape-rendering="crispEdges"><path fill="#4a433d" d="M362 118h8v8h-8zM372 118h8v8h-8zM382 118h8v8h-8zM392 118h8v8h-8zM402 118h8v8h-8zM412 118h8v8h-8zM422 118h8v8h-8zM432 118h8v8h-8zM442 118h8v8h-8zM452 118h8v8h-8z"/><path fill="#7fb069" d="M222 118h8v8h-8zM232 118h8v8h-8zM242 118h8v8h-8zM252 118h8v8h-8zM262 118h8v8h-8zM272 118h8v8h-8zM282 118h8v8h-8zM292 118h8v8h-8zM302 118h8v8h-8zM312 118h8v8h-8zM322 118h8v8h-8zM332 118h8v8h-8zM342 118h8v8h-8zM352 118h8v8h-8z"/></g>
+<text class="t" x="460" y="86" font-size="11" fill="#a39a8e" text-anchor="end">fase 2 de 5</text>
+<text class="t" x="222" y="110" font-size="12" fill="#f3efe6">364 XP</text>
+<text class="t" x="460" y="110" font-size="11" fill="#a39a8e" text-anchor="end">retoño: 400 XP</text>
+<g shape-rendering="crispEdges"><path fill="#4a433d" d="M432 118h8v8h-8zM442 118h8v8h-8zM452 118h8v8h-8z"/><path fill="#7fb069" d="M222 118h8v8h-8zM232 118h8v8h-8zM242 118h8v8h-8zM252 118h8v8h-8zM262 118h8v8h-8zM272 118h8v8h-8zM282 118h8v8h-8zM292 118h8v8h-8zM302 118h8v8h-8zM312 118h8v8h-8zM322 118h8v8h-8zM332 118h8v8h-8zM342 118h8v8h-8zM352 118h8v8h-8zM362 118h8v8h-8zM372 118h8v8h-8zM382 118h8v8h-8zM392 118h8v8h-8zM402 118h8v8h-8zM412 118h8v8h-8zM422 118h8v8h-8z"/></g>
 <text class="t" x="222" y="150" font-size="10" fill="#a39a8e">racha</text>
 <text class="t b" x="222" y="168" font-size="15" fill="#f3efe6">0 días</text>
 <text class="t" x="308" y="150" font-size="10" fill="#a39a8e">activo 30 d</text>
-<text class="t b" x="308" y="168" font-size="15" fill="#f3efe6">2/30</text>
+<text class="t b" x="308" y="168" font-size="15" fill="#f3efe6">1/30</text>
 <text class="t" x="402" y="150" font-size="10" fill="#a39a8e">repos</text>
 <text class="t b" x="402" y="168" font-size="15" fill="#f3efe6">6</text>
 <text class="t" x="222" y="188" font-size="10" fill="#a39a8e">accesorios: flor</text>
